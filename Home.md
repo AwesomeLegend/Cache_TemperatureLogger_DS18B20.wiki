@@ -2,6 +2,10 @@ Welcome to the Cache_TemperatureLogger_DS18B20 wiki!
 
 I did this project as a start in order to save data to a database using the ESP8266 WiFi board. 
 
+This Project uses:
+* ESP12E Wireless Module ESP8266
+* 18B20 Temperature Sensor
+
 This project demonstrates the following:
 1. How to use two different methods of sending http requests
 2. Cache basic REST Service
