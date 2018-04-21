@@ -4,4 +4,6 @@ Close and reopen the Arduino IDE. Under the tools menu there will be an option c
 Here is an in detail video I discovered on how to do this. 
 [#121 SPIFFS and JSON to save configurations on an ESP8266](https://www.youtube.com/watch?v=jIOTzaeh7fs) 
 
+![Upload Config File 2](https://github.com/AwesomeLegend/Cache_TemperatureLogger_DS18B20/blob/master/Images/FileUploadESP8266_2.PNG)
 
+![Config File Upload 1](https://github.com/AwesomeLegend/Cache_TemperatureLogger_DS18B20/blob/master/Images/FileUploadESP8266_1.PNG)
